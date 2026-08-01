@@ -1,7 +1,7 @@
 <!-- IMPORTANT: Replace all instances of `YOUR_GITHUB_USERNAME` with your actual GitHub username! -->
 
 <h1 align="center">Hi 👋, I'm Anshumaan Singh</h1>
-<h3 align="center">A passionate Machine Learning & AI Developer crafting intelligent solutions.</h3>
+<h3 align="center">A passionate Software Developer.</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
